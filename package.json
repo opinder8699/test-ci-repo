@@ -1,0 +1,13 @@
+{
+  "name": "test-ci-repo",
+  "version": "1.0.0",
+  "main": "index.js",
+    "scripts": {
+    "test": "echo \"Tests passed\"",
+    "build": "echo \"Build successful\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
