@@ -1,13 +1,9 @@
 {
   "name": "test-ci-repo",
   "version": "1.0.0",
-  "main": "index.js",
-    "scripts": {
-    "test": "echo \"Tests passed\"",
-    "build": "echo \"Build successful\""
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "scripts": {
+    "lint": "node -e \"console.log('Checking code style...'); console.log('No lint errors found')\"",
+    "test": "node -e \"console.log('Running unit tests...'); console.log('5 tests passed')\"",
+    "build": "node -e \"console.log('Building application...'); console.log('Build completed')\""
+  }
 }
